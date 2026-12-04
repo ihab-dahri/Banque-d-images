@@ -1,7 +1,7 @@
 package fr.univrouen.banqueimages.controller;
 
 import fr.univrouen.banqueimages.command.Command;
-import fr.univrouen.banqueimages.command.CurrentCommand;
+import fr.univrouen.banqueimages.command.Selected;
 import fr.univrouen.banqueimages.service.GalleryService;
 import jakarta.inject.Inject;
 import jakarta.servlet.ServletException;
@@ -21,7 +21,7 @@ public class FrontController extends HttpServlet {
     private GalleryService galleryService;
 
     @Inject
-    @CurrentCommand
+    @Selected
     private Command command;
 
     @Override

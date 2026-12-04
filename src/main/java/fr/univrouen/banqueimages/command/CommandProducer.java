@@ -20,7 +20,7 @@ public class CommandProducer {
 
     @Produces
     @RequestScoped
-    @CurrentCommand
+    @Selected
     public Command produceCommand() {
         String page = request.getParameter("page");
         if (CustomGalleryCommand.PAGE_SELECT.equals(page) || CustomGalleryCommand.PAGE_CUSTOM.equals(page)) {
