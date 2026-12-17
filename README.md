@@ -1,18 +1,13 @@
+Ihab Dahri
+
 # Banque d'images
-Auteur:Ihab Dahri
 
-Une  appli web qui affiche des images tirées d'une banque de 82 catégories.
-Par défaut on voit 50 images au hasard. Le bouton "Personnalisé" permet de choisir
-une catégorie et le nombre d'images à afficher.
+Application web qui permet de parcourir une banque d'images classées par catégorie.
 
-J'ai utilisé une architecture MVC avec une seule servlet (FrontController) qui reçoit
-toutes les requêtes et les passe à la bonne commande (RandomGalleryCommand ou
-CustomGalleryCommand). Les images sont chargées en mémoire au démarrage, et l'affichage
-se fait avec des JSP. Les dépendances sont gérées avec CDI.
+Par défaut, la page affiche 50 images choisies au hasard. Le mode personnalisé permet
+de choisir une catégorie et un nombre d'images. Si la demande n'est pas possible,
+un message d'erreur s'affiche.
 
-Pour lancer le projet (Java 17, Maven, GlassFish 7) :
-
-    mvn clean package
-    asadmin deploy --force=true target/banque-images.war
-
-Puis aller sur http://localhost:8080/banque-images/
+L'application suit une architecture MVC : une seule servlet reçoit toutes les requêtes
+et les confie à la bonne commande, le modèle gère les images en mémoire, et les pages
+sont affichées avec des JSP. Les dépendances sont gérées avec CDI.
